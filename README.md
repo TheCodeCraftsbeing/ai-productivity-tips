@@ -1,8 +1,10 @@
 # AI productivity tips
 
-AI productivity tips from AI coding people on X, collected twice a day (9 AM and 9 PM IST). New tips arrive as a pull request, and only the ones Arun approves get merged.
+A curated collection of practical tips on AI coding and productivity: coding agents, prompting, agent workflows, and tools like Claude Code, Codex, Cursor, Gemini and Grok.
 
-## Tracked accounts
+Tips are gathered from builders and engineers on X twice a day (9 AM and 9 PM IST). Each batch arrives as a pull request, and only the tips Arun approves get merged. The list of sources below grows over time.
+
+## Current sources
 - [@poteto](https://x.com/poteto)
 - [@bcherny](https://x.com/bcherny)
 - [@thsottiaux](https://x.com/thsottiaux)

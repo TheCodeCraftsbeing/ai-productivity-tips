@@ -1,6 +1,6 @@
 # AI productivity tips
 
-AI productivity tips collected from a few people on X, collected twice a day (9 AM and 9 PM IST). New tips arrive as a pull request, and only the ones Arun approves get merged.
+AI productivity tips from AI coding people on X, collected twice a day (9 AM and 9 PM IST). New tips arrive as a pull request, and only the ones Arun approves get merged.
 
 ## Tracked accounts
 - [@poteto](https://x.com/poteto)
@@ -21,6 +21,16 @@ AI productivity tips collected from a few people on X, collected twice a day (9 
 - [@steipete](https://x.com/steipete)
 - [@kitlangton](https://x.com/kitlangton)
 - [@moboudra](https://x.com/moboudra)
+- [@PovilasKorop](https://x.com/PovilasKorop)
+- [@_philschmid](https://x.com/_philschmid)
+- [@mattyp](https://x.com/mattyp)
+- [@rodydavis](https://x.com/rodydavis)
+- [@dexhorthy](https://x.com/dexhorthy)
+- [@RLanceMartin](https://x.com/RLanceMartin)
+- [@simonw](https://x.com/simonw)
+- [@JinjingLiang](https://x.com/JinjingLiang)
+- [@hwchase17](https://x.com/hwchase17)
+- [@BHolmesDev](https://x.com/BHolmesDev)
 
 ## Layout
 - `notes/general/`: evergreen notes and summaries
